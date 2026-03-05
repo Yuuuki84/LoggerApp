@@ -1,0 +1,14 @@
+C:\Users\YukiNishimura\Desktop\LoggerApp\bin\Debug\net10.0\LoggerApp.exe
+C:\Users\YukiNishimura\Desktop\LoggerApp\bin\Debug\net10.0\LoggerApp.deps.json
+C:\Users\YukiNishimura\Desktop\LoggerApp\bin\Debug\net10.0\LoggerApp.runtimeconfig.json
+C:\Users\YukiNishimura\Desktop\LoggerApp\bin\Debug\net10.0\LoggerApp.dll
+C:\Users\YukiNishimura\Desktop\LoggerApp\bin\Debug\net10.0\LoggerApp.pdb
+C:\Users\YukiNishimura\Desktop\LoggerApp\obj\Debug\net10.0\LoggerApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\YukiNishimura\Desktop\LoggerApp\obj\Debug\net10.0\LoggerApp.AssemblyInfoInputs.cache
+C:\Users\YukiNishimura\Desktop\LoggerApp\obj\Debug\net10.0\LoggerApp.AssemblyInfo.cs
+C:\Users\YukiNishimura\Desktop\LoggerApp\obj\Debug\net10.0\LoggerApp.csproj.CoreCompileInputs.cache
+C:\Users\YukiNishimura\Desktop\LoggerApp\obj\Debug\net10.0\LoggerApp.dll
+C:\Users\YukiNishimura\Desktop\LoggerApp\obj\Debug\net10.0\refint\LoggerApp.dll
+C:\Users\YukiNishimura\Desktop\LoggerApp\obj\Debug\net10.0\LoggerApp.pdb
+C:\Users\YukiNishimura\Desktop\LoggerApp\obj\Debug\net10.0\LoggerApp.genruntimeconfig.cache
+C:\Users\YukiNishimura\Desktop\LoggerApp\obj\Debug\net10.0\ref\LoggerApp.dll
